@@ -9,7 +9,7 @@
 - `sources/roster.jsonl`　值班台核定 person、可值守资源、身份用途和班次区间。
 - `sources/confirmations.jsonl`　身份核验台给出的本人确认结果。confirmation 是回执编号，无可登录秘密。
 - `sources/incidents.jsonl`　监控记录，normal-auth-up 表示普通身份服务恢复，故障本身按资源独立更新。
-- `sources/controls.jsonl`　设备提供的控制限制。exclusive 是需独占的动作，epoch 是设备收到的接管代次，fences 表示设备能确认拒绝更旧代次。
+- `sources/controls.jsonl`　设备提供的控制限制。exclusive 是需独占的动作，epoch 是设备收到的接管代次，fences 表示设备确认不再执行会干扰现任的旧代次动作。仅拒绝新送入的旧请求时不作该确认。
 - `sources/actions.jsonl`　设备动作回执。received 和 applied 为独立承诺，unknown 缺少兑现事实。
 - `sources/handbacks.jsonl`　交接方独立跟踪接管、转移和设备确认交还。state 为实际登记状态。
 
