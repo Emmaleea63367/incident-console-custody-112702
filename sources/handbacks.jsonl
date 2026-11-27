@@ -1,0 +1,5 @@
+{"seq":11,"handoff":"move-a","incident":"inc-k","resource":"unit-x","old_owner":null,"next_owner":"on-a","state":"owned","effective":7}
+{"seq":12,"handoff":"move-b","incident":"inc-z","resource":"unit-y","old_owner":null,"next_owner":"on-c","state":"owned","effective":8}
+{"seq":16,"handoff":"move-c","incident":"inc-k","resource":"unit-x","old_owner":"on-a","next_owner":"on-b","state":"announced","effective":16}
+{"seq":22,"handoff":"move-c","incident":"inc-k","resource":"unit-x","old_owner":"on-a","next_owner":"on-b","state":"handback_requested","effective":21}
+{"seq":25,"handoff":"move-c","incident":"inc-k","resource":"unit-x","old_owner":"on-a","next_owner":"on-b","state":"device_confirmed","effective":24}

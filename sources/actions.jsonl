@@ -1,0 +1,5 @@
+{"seq":9,"receipt":"act-p","resource":"unit-x","epoch":1,"operator":"on-a","action":"restart","status":"received","when":9}
+{"seq":10,"receipt":"act-q","resource":"unit-y","epoch":1,"operator":"on-c","action":"isolate","status":"applied","when":10}
+{"seq":18,"receipt":"act-p","resource":"unit-x","epoch":1,"operator":"on-a","action":"restart","status":"unknown","when":null}
+{"seq":19,"receipt":"act-d","resource":"unit-x","epoch":2,"operator":"watch-d","action":"inspect","status":"applied","when":18}
+{"seq":21,"receipt":"act-p","resource":"unit-x","epoch":1,"operator":"on-a","action":"restart","status":"applied","when":19}

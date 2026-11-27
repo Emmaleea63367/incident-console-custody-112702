@@ -1,0 +1,4 @@
+{"seq":1,"person":"on-a","team":"first","resource":"unit-x","role":"lead","from":0,"until":18}
+{"seq":2,"person":"on-b","team":"second","resource":"unit-x","role":"lead","from":16,"until":40}
+{"seq":3,"person":"on-c","team":"first","resource":"unit-y","role":"lead","from":0,"until":50}
+{"seq":4,"person":"watch-d","team":"monitor","resource":"unit-x","role":"diagnose","from":0,"until":70}

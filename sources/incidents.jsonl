@@ -1,0 +1,4 @@
+{"seq":5,"incident":"inc-k","resource":"unit-x","state":"outage","opened":5,"deadline":35}
+{"seq":6,"incident":"inc-z","resource":"unit-y","state":"outage","opened":6,"deadline":35}
+{"seq":20,"incident":"inc-k","resource":"unit-x","state":"normal-auth-up","opened":5,"deadline":35}
+{"seq":26,"incident":"inc-z","resource":"unit-y","state":"outage","opened":6,"deadline":40}

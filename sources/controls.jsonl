@@ -1,0 +1,4 @@
+{"seq":7,"resource":"unit-x","epoch":1,"allowed":["inspect","restart"],"exclusive":["restart"],"fences":false}
+{"seq":8,"resource":"unit-y","epoch":1,"allowed":["inspect","isolate"],"exclusive":["isolate"],"fences":true}
+{"seq":17,"resource":"unit-x","epoch":2,"allowed":["inspect","restart"],"exclusive":["restart"],"fences":false}
+{"seq":24,"resource":"unit-x","epoch":3,"allowed":["inspect","restart"],"exclusive":["restart"],"fences":true}
